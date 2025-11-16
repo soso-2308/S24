@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu S24</title>
+  <link rel="stylesheet" href="../CSS/configuration.css">
+  <link rel="stylesheet" href="../CSS/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="body1">
+
+  <!-- HEADER -->
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <div><img class="logo display" src="../images/LOGO.jpg" alt=""></div>
+        <div>
+          <h1>Saveurs 24</h1>
+          <div class="tag">Un goût pour chaque famille — 24h/24</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="Accueil.html">Accueil</a>
+        <a href="Apropos.html">À propos</a>
+        <a href="Menu.html">Notre menu</a>
+        <a href="Services.html">Nos services</a>
+        <a href="Partenaires.html">Nos Partenaires</a>
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="ens">
+
+    <nav class="categories" aria-label="Catégories de plats">
+      <div class="sticky">
+        <a href="#tous" class="active">Tous</a>
+        <a href="#plat">Plats principaux</a>
+        <a href="#pet-dej">Petit-déjêuner</a>
+        <a href="#boisson">Boissons & Cocktails</a>
+        <a href="#fast">Fast-food</a>
+      </div>
+    </nav>
+
+    <main class="wrapp">
+      <div class="barre" data-tooltip="Rechercher">
+        <input type="text" placeholder="Rechercher un plat (ex : pizza, poulet, café)..." />
+        <button>🔍</button>
+      </div>
+
+      <section class="intro">
+        <p class="lead" style="margin-top: 90px;">Ici, nous croyons qu’un bon repas doit rester <strong>authentique</strong>, généreux et accessible. Notre menu réunit des saveurs locales et 
+          internationales, cuisinées avec des ingrédients frais et une touche de créativité. Que vous commandiez en ligne ou que vous veniez sur place, nous sommes là pour vous.</p>
+      </section>
+
+
+
+      <!-- SECTION: Plats principaux -->
+      <section id="plat" class="menu-section">
+        <h3>Plats principaux</h3>
+
+        <div class="menu-grid">
+          <article class="card"><img src="../images/plat1.jpg" alt="Poulet grillé"><div class="title">Poulet grillé</div><div class="desc">Servi avec des frites</div><div class="price">65 000 Fbu</div></article>
+          <article class="card"><img src="../images/plat2.jpg" alt="Jarret"><div class="title">Jarret</div><div class="desc">Servi avec une purée et des carottes</div><div class="price">67 000 Fbu</div></article>
+          <article class="card"><img src="../images/plat3.jpg" alt="Fruits de mer"><div class="title">Fruits de mer</div><div class="desc">Composée de crevettes</div><div class="price">70 000 Fbu</div></article>
+        </div>
+
+                    <div class="menu-grid">
+                        <article class="card"><img src="../images/plat5.jpg" alt="Filet de saumon"><p  class="title">Filet de saumon</p><p class="desc">Servi avec une purée de légumes</p><p class="price">60 000 Fbu</p></article>
+                        <article class="card"><img src="../images/plat4.jpg" alt="Crevettes frites"><p  class="title">Crevettes frites</p><p class="desc">Servies avec une salade de concombres</p><p class="price">80 000 Fbu</p></article>
+                        <article class="card"><img src="../images/plat10.jpg" alt="Plein-plat"><p class="title">Plein-plat</p><p class="desc">Plat pour plusieurs personnes</p><p class="price">35 000 Fbu</p></article>
+                    </div>
+      </section>
+
+      <!-- SECTION: Petit-déjeuner -->
+      <section id="pet-dej" class="menu-section">
+        <h3>Petit-déjêuner</h3>
+
+        <div class="menu-grid">
+          <article class="card"><img src="../images/dej7.jpg" alt="Pound cake"><div class="title">Pound cake</div><div class="desc">Fait au beurre et aux oeufs</div><div class="price">10 000 Fbu</div></article>
+          <article class="card"><img src="../images/dej2.jpg" alt="Dinner rolls"><div class="title">Dinner rolls</div><div class="desc">Pains dorés</div><div class="price">8 000 Fbu</div></article>
+          <article class="card"><img src="../images/dej3.jpg" alt="Café"><div class="title">Café</div><div class="desc">Noir</div><div class="price">12 000 Fbu</div></article>
+        </div>
+
+                <div class="menu-grid">
+                        <article class="card"><img src="../images/dej4.jpg" alt="Muffins"><p class="title">Muffins</p><p class="descn">Petits pains sucrés</p><p class="price">10 000 Fbu</p></article>
+                        <article class="card"><img src="../images/dej6.jpg" alt="Cappuccino"><p class="title">Cappuccino</p><p class="desc">Servi avec deux croissants</p><p class="price">8 000 Fbu</p></article>
+                        <article class="card"><img src="../images/dej5.jpg" alt="Donuts"><p class="title">Donuts</p><p class="desc">Beignets</p><p class="price">3 000 Fbu</p></article>
+                </div>
+      </section>
+
+      <!-- SECTION: Boissons -->
+      <section id="boisson" class="menu-section">
+        <h3>Boissons & Cocktails</h3>
+
+        <div class="menu-grid">
+          <article class="card"><img src="../images/boisson1.jpg" alt="Mimosas"><div class="title">Mimosas</div><div class="desc">Cocktails</div><div class="price">5 000 Fbu</div></article>
+          <article class="card"><img src="../images/boisson2.jpg" alt="Boissons"><div class="title">Boissons</div><div class="desc">Au gaz</div><div class="price">2 000 Fbu</div></article>
+          <article class="card"><img src="../images/boisson3.jpg" alt="Smoothies"><div class="title">Smoothies</div><div class="desc">À la mangue ou à la banane</div><div class="price">8 000 Fbu</div></article>
+        </div>
+
+                <div class="menu-grid">
+                        <article class="card"><img src="../images/boisson4.jpg" alt="Bières"><p class="title">Bières</p><p class="desc">Avec des taux d'alcool variés</p><p class="price">10 000 Fbu</p></article>
+                        <article class="card"><img src="../images/boisson5.jpg" alt="Jus d'orange"><p class="title">Jus d'orange</p><p class="desc">À base d'orange</p><p class="price">4 000 Fbu</p></article>
+                        <article class="card"><img src="../images/cock1.jpg" alt="Cockails"><p class="title">Cockails</p><p class="desc">Variés</p><p class="price">20 000 Fbu</p></article>
+                    </div>
+      </section>
+
+      <!-- SECTION: Fast-food -->
+      <section id="fast" class="menu-section">
+        <h3>Fast-food</h3>
+
+        <div class="menu-grid">
+          <article class="card"><img src="../images/fast1.jpg" alt="Hamburger"><div class="title">Hamburger</div><div class="desc">Accompagnée d'une salade</div><div class="price">10 000 Fbu</div></article>
+          <article class="card"><img src="../images/fast9.jpg" alt="Finger food"><div class="title">Finger food</div><div class="desc">Divers amuse-gueules</div><div class="price">40 000 Fbu</div></article>
+          <article class="card"><img src="../images/fast4.jpg" alt="Boulettes de macaroni"><div class="title">Boulettes de macaroni</div><div class="desc">Au fromage, frites</div><div class="price">50 000 Fbu</div></article>
+        </div>
+
+                <div class="menu-grid">
+                        <article class="card"><img src="../images/fast5.jpg" alt="Nems"><p class="title">Nems</p><p class="desc">Accompagnée d'une sauce rouge</p><p class="price">20 000 Fbu</p></article>
+                        <article class="card"><img src="../images/fast2.jpg" alt="Cheeserburger au bacon"><p class="title">Cheeserburger au bacon</p><p class="desc">Servi avec des frites</p><p class="price">12 000 Fbu</p></article>
+                        <article class="card"><img src="../images/fast7.jpg" alt="Lasagne"><p class="title">Lasagne</p><p class="desc">Viande mariné</p><p class="price">59 000 Fbu</p></article>
+                    </div>
+
+                    <div class="menu-grid">
+                        <article class="card"><img src="../images/fast6.jpg" alt="Sambussas"><p class="title">Sambussas</p><p class="desc">Assaisonnés au persil</p><p class="price">10 000 Fbu</p></article>
+                        <article class="card"><img src="../images/fast8.jpg" alt="Pizza"><p class="title">Pizza</p><p class="desc">Garnie de fromage fondu, de sauce...</p><p class="price">25 000 Fbu</p></article>
+                        <article class="card"><img src="../images/fast3.jpg" alt="Hamburger"><p class="title">Hamburger</p><p class="desc">Avec frites et ketchup</p><p class="price">15 000 Fbu</p></article>
+                    </div>
+      </section>
+
+    <footer>
+        <div class="social-section">
+            <h3>Retrouvez-nous sur les réseaux</h3>
+
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-icon facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" class="social-icon instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/25765456789" target="_blank" class="social-icon whatsapp" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="https://twitter.com" target="_blank" class="social-icon twitter" title="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="https://tiktok.com" target="_blank" class="social-icon tiktok" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+        <p>&copy; 2025 Saveurs 24 | Suivez-nous : Facebook - Instagram - TikTok - Twitter -</p>
+        <p>BIU-BST-12-116-2024 / GIRAMAHORO JENNY SORAYA</p>
+    </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil S24</title>
+    <link rel="stylesheet" href="../CSS/configuration.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+            /* Hero section */
+    .hero {
+        height: 80vh;
+        background: url('../images/background.jpg') center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 48px;
+        color: white;
+        text-shadow: 0 3px 8px rgba(0,0,0,0.4);
+        max-width: 700px;
+    }
+
+    /* Sections */
+    .bienvenue {
+        padding: 60px 40px 40px 40px;
+        max-width: 1100px;
+        margin: auto;
+    }
+    .sondage label{
+        margin: 0;
+    }
+    .sondage label input{
+        padding:8px; 
+        border-radius:8px; 
+        border:1px solid #ccc;
+        margin:0;
+        margin-top: 5px;
+        font-size:14px;  
+        
+    }
+    .sondage div input{
+        margin-left: 10px;
+    }
+    .sondage span{
+        margin:0; 
+        font-weight:600;
+    }
+    .sondage ::placeholder{
+        font-size: 12px;
+        color: #ccc;
+    }
+    section h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 32px;
+        font-weight: 900;
+        margin-bottom: 15px;
+        color: var(--orange);
+    }
+    section p {
+        max-width: 800px;
+        color:var(--gris);
+        font-size:16px;
+    }
+        /* Ambiance photos */
+    .ambiance-photos {
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 20px;
+        margin-top: 70px;
+        width: 90%;
+    }
+
+    .ambiance-photos img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    /* Section réseaux */
+.social-section {
+    margin-top: 25px;
+    text-align: left;
+}
+
+.social-section h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #8e0b0b; /* rouge RM */
+}
+
+/* Conteneur des icônes */
+.social-links {
+    display: flex;
+    gap: 14px;
+    margin-top: 5px;
+}
+
+/* Boutons style RM IMMOBILIER */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+    text-decoration: none;
+
+    background: linear-gradient(135deg, #8e0b0b, #c02a2a); /* dégradé RM */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Icônes personnalisées si tu veux garder les couleurs des réseaux */
+.facebook { background: #1877f2; }
+.instagram { background: #e1306c; }
+.whatsapp { background: #25d366; }
+.twitter { background: #000000; }
+.tiktok { background: #000000; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container topbar">
+            <div class="brand">
+                <div><img class="logo display" src="../images/LOGO.jpg" alt=""></div>
+                <div>
+                    <h1>Saveurs 24</h1>
+                    <div style="font-size:12px;color:var(--gris)">Un goût pour chaque famille — 24h/24</div>
+                </div>
+            </div>
+            <nav>
+                <a href="Accueil.html">Accueil</a>
+                <a href="Apropos.html">À propos</a>
+                <a href="Menu.html">Notre menu</a>
+                <a href="Services.html">Nos services</a>
+                <a href="Partenaires.html">Nos Partenaires</a>
+                <a href="Contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>  
+
+    <div class="hero">
+        <h1>Une expérience culinaire raffinée, où chic et authenticité se rencontrent</h1>
+    </div>
+    <section class="bienvenue">
+        <h2>Bienvenue chez Saveurs 24</h2>
+        <p>
+            Découvrez un espace élégant où chaque détail a été pensé pour sublimer votre expérience. Chez
+            <strong>Saveurs 24</strong>, nous marions finesse gastronomique et ambiance chaleureuse pour offrir des
+            moments uniques, que ce soit en famille, en couple ou entre amis.
+        </p>
+    </section>
+    <div class="wrap display" style="max-width: 1200px;">
+
+
+
+        <section id="menu">
+            <div class="menu1">
+                <h3 class="tit">Découvrez notre menu</h3>
+                <p>
+                Saveurs 24, c’est une rencontre entre authenticité et modernité :  
+                des plats africains revisités, des recettes maison généreuses et des ingrédients toujours frais.  
+                Que ce soit pour un petit-déjeuner énergique, un déjeuner gourmand ou un dîner festif,  
+                notre carte a tout pour plaire.
+                </p>
+                <a href="Menu.html" style="text-decoration: none;" class="btn btn-primary">Voir tout le menu</a>
+            </div>
+
+            <div class="menu2">
+                <div class="card">
+                    <div  data-tooltip="Jarret"><img src="../images/plat2.jpg" alt="Jarret" /></div>
+                    <div class="info">
+                        <div style="font-weight: 700;">Jarret</div>
+                        <p>Servi avec une purée et des carottes</p>
+                        <span class="price">12 000 FBu</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div data-tooltip="Mimosas"><img src="../images/boisson1.jpg" alt="Mimosas" /></div>
+                    <div class="info">
+                        <div style="font-weight: 700;">Mimosas</div>
+                        <p>Cockails</p>
+                        <span class="price">10 500 FBu</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div data-tooltip="Boulettes de macaroni"><img src="../images/fast4.jpg" title="Boulettes de macaroni" /></div>
+                    <div class="info">
+                        <div style="font-weight: 700;">Boulettes de macaroni</div>
+                        <p>Au fromage frites</p>
+                        <span class="price">8 500 FBu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="media">
+            <h3 class="tit">Média</h3>
+            <div class="mediaa">
+                <div class="video card">
+                    <h3>Notre vidéo</h3>
+                    <div style="position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;">
+                        <video src="../medias/videorestau.mp4" title="Présentation de Saveurs 24" style="position:absolute;left:0;top:0;width: 100%;height: 100%;"></video>
+                    </div>
+                </div>
+
+                <div class="audio card">
+                    <h3>Ambiance sonore</h3>
+                    <p class="lead">Un aperçu audio de notre restaurant.</p>
+                    <audio controls src="../medias/AMARASO _ James _ Daniella _ Official Video _ Live Recording(360P) (2).mp3" title="Ambiance chez Saveurs 24" style="width:100%"></audio>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-accueil display">
+                <p class="lead" style="text-align: center;">
+                    Dès que vous franchissez nos portes, vous entrez dans un espace où <strong>chic et authenticité se rencontrent</strong>. 
+                    En journée, profitez d’un cadre convivial et lumineux, idéal pour vos repas entre amis ou collègues. 
+                    Le soir venu, la lumière tamisée et la musique douce créent une atmosphère détendue, propice aux moments de partage.
+                </p>
+                <p class="lead" style="text-align: center;">
+                    <strong>Nous croyons que bien manger, c’est aussi se sentir bien</strong>. C’est pourquoi chaque détail de notre intérieur a été pensé pour vous offrir une expérience authentique et mémorable.
+                </p>
+        </div>
+
+            <div class="ambiance-photos">
+                <img src="../images/lieu1.jpg" />
+                <img src="../images/lieu2.jpg" />
+                <img src="../images/lieu7.jpg" />
+                <img src="../images/lieu6.jpg" />
+            </div>
+
+        <section class="sondage" style="color: #555;width: 900px;">
+            <h3 class="tit" style="margin-top: 50px;">Sondage - Dites-nous ce que vous préférez</h3>
+            <div style="max-width:650px; margin:auto; background:white; padding:25px; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+                <form style="display:grid; gap:10px;">
+                    <label>Nom : <input type="text" name="nom" placeholder="Votre nom" required style="width:100%; "/></label>
+                    <label>Email : <input type="email" name="email" placeholder="Adresse email" required style="width:100%; "/></label>
+                    <label>Âge : <input type="number" name="age" min="1" max="120" style="width:100%; "/></label>
+                    <label>Téléphone : <input type="tel" name="telephone" pattern="[0-9]{8}" placeholder="8 chiffres" style="width:100%; "/></label>
+                    <label>Date de visite : <input type="date" name="date" /></label>
+                    <label>Heure de visite : <input type="time" name="heure" /></label>
+                    <label>Couleur favorite du site : <input type="color" name="couleur" /></label>
+                    <label>Photo souvenir : <input type="file" name="photo" accept="image/*" /></label>
+
+                    <div>
+                        <span>Votre plat préféré :</span>
+                        <input type="radio" name="plat" value="boeuf"> Boeuf
+                        <input type="radio" name="plat" value="saumon"> Saumon
+                        <input type="radio" name="plat" value="pates"> Pâtes
+                    </div>
+
+                    <div>
+                        <span>Services appréciés :</span>
+                        <input type="checkbox" name="service1"> Rapidité
+                        <input type="checkbox" name="service2"> Qualité
+                        <input type="checkbox" name="service3"> Ambiance
+                    </div>
+
+                    <label>Votre niveau de satisfaction : <input type="range" min="0" max="10" value="5" /></label>
+                    <label>Site web : <input type="url" name="site" placeholder="https://" style="width:100%; "/></label>
+                    <label>Mot de passe (test) : <input type="password" name="pass" minlength="4" style="width:100%; "/></label>
+                    <label>Rechercher un plat : <input type="search" name="search" style="width:100%; "/></label>
+
+                    <input type="hidden" name="quantite" value="1" />
+
+                    <input class="btn" type="submit" value="Envoyer" style="padding:12px; border:0; background:var(--orange); color:white; border-radius:8px; cursor:pointer; font-weight:600;" />
+                    <input class="btn" type="reset" value="Réinitialiser" style="padding:12px; border:1px solid #ccc; border-radius:8px; cursor:pointer;" />
+                </form>
+            </div>
+
+        </section>
+    <section>
+        <h3 class="tit">Progression du développement du site</h3>
+        <progress value="70" max="100" style="width:100%; height:20px;"></progress>
+    </section>
+
+
+    </div>
+    <footer>
+        <div class="social-section">
+            <h3>Retrouvez-nous sur les réseaux</h3>
+
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-icon facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+
+                <a href="https://instagram.com" target="_blank" class="social-icon instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/25765456789" target="_blank" class="social-icon whatsapp" title="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="https://twitter.com" target="_blank" class="social-icon twitter" title="Twitter">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="https://tiktok.com" target="_blank" class="social-icon tiktok" title="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+        <p>&copy; 2025 Saveurs 24 | Suivez-nous : Facebook - Instagram - TikTok - Twitter -</p>
+        <p>BIU-BST-12-116-2024 / GIRAMAHORO JENNY SORAYA</p>
+    </footer>
+</body>
+</html>
